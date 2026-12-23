@@ -1,0 +1,4 @@
+supplier_id,capacity_per_period,assigned_products,mean_assigned_demand
+S1,81,4,54
+S2,63,3,42
+S3,69,3,46

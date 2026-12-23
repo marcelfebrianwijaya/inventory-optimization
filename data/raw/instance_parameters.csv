@@ -1,0 +1,2 @@
+number_of_products,number_of_suppliers,number_of_periods,number_of_scenarios,warehouse_capacity,minimum_expected_fill_rate,random_seed
+10,3,20,2,497,0.85,42

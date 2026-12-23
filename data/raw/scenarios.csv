@@ -1,0 +1,3 @@
+scenario,probability,description
+Normal,0.7,Normal operating conditions
+Adverse,0.3,Moderate adverse conditions
